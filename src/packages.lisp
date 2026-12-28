@@ -1,5 +1,4 @@
-
-(defpackage :hmmm-lab
+(defpackage :hmmm
   (:use :cl)
   (:export
    #:with-canvas-loop
